@@ -1,8 +1,8 @@
 # Tanzer Anderson Private Trading Ledger — Hosted Browser Release
 
-- Checked at: 2026-11-30T08:07:50Z
+- Checked at: 2026-12-01T15:58:40Z
 - Production URL: https://hank475.github.io/tanzer-anderson-website/trading-journal/
-- Verification source SHA: b62b296a64b8bc380d9d7fbdd4f59c443fa25f45
+- Verification source SHA: ac911c6d5374b3c4186106e12050c3fa6726c1a9
 - Hosting: GitHub Pages
 - Browser installation required: No
 - Mac command or local server required: No
