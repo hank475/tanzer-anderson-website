@@ -1,6 +1,6 @@
 # Meridian Oil Radar — Hosted Webpage
 
-- Checked at: 2026-12-24T15:47:40Z
+- Checked at: 2026-12-24T20:55:12Z
 - Job status: success
 - Last stage: production-verification
 - Production URL: https://hank475.github.io/tanzer-anderson-website/oil-radar/
@@ -10,7 +10,7 @@
 - Replit required: No
 - External deployment secrets required: No
 - Scheduled refresh cadence: 15 minutes
-- Snapshot generated at: 2026-12-24T15:46:57.652Z
+- Snapshot generated at: 2026-12-24T20:54:29.955Z
 - News intelligence items: 34
 - Available market series: 10
 - Available fundamental series: 6
