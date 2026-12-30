@@ -3,26 +3,26 @@
     "product": "NQ Intelligence Firm",
     "version": "2.0.0",
     "mode": "LIVE_PUBLIC",
-    "generated_at_utc": "2026-12-30T19:28:08.643050Z",
-    "generated_at_ct": "Wednesday, December 30, 2026 \u00b7 1:28 PM CT",
+    "generated_at_utc": "2026-12-30T22:56:41.549477Z",
+    "generated_at_ct": "Wednesday, December 30, 2026 \u00b7 4:56 PM CT",
     "refresh_target_seconds": 300,
     "internet_connected": true,
     "market_data_class": "public delayed or indicative; not exchange-licensed tick real-time",
     "official_release_class": "internet-live when source is reachable",
     "disclosure": "Public-source decision support only. Verify prices with the trading venue before acting.",
-    "content_sha256": "f8e5767e440ffe36d5b3f092c5963bbcd9022cc5ec90f37d206f79be871466d0"
+    "content_sha256": "127219edbf9d630518d605d7c31f72b781e08312c951f5c9a4fe474dc4f02646"
   },
   "director": {
     "bias": "defensive",
-    "score": -0.794,
-    "confidence": 0.8,
+    "score": -0.716,
+    "confidence": 0.78,
     "regime": {
       "name": "two-way-auction",
       "structure": "directional",
       "volatility": "normal-volatility",
       "confidence": 0.83
     },
-    "assessment": "The conditional posture is defensive. The tape is classified as two-way-auction, with bearish alignment and session inventory unknown. 2 of 8 tracked megacaps are advancing. Priority is confirmation at mapped liquidity rather than prediction between levels.",
+    "assessment": "The conditional posture is defensive. The tape is classified as two-way-auction, with bearish alignment and session inventory unknown. 3 of 8 tracked megacaps are advancing. Priority is confirmation at mapped liquidity rather than prediction between levels.",
     "trade_permission": {
       "state": "RESTRICTED",
       "blockers": [],
@@ -49,33 +49,33 @@
     },
     "QQQ": {
       "status": "available",
-      "price": 666.1608,
-      "change": -3.0292,
-      "change_pct": -0.453,
-      "as_of": "2026-12-30T19:28:08Z",
-      "freshness_seconds": 1,
+      "price": 669.55,
+      "change": 0.36,
+      "change_pct": 0.054,
+      "as_of": "2026-12-30T22:54:38Z",
+      "freshness_seconds": 123,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NGM"
     },
     "SOXX": {
       "status": "available",
-      "price": 137.175,
-      "change": -3.435,
-      "change_pct": -2.443,
-      "as_of": "2026-12-30T19:28:07Z",
-      "freshness_seconds": 2,
+      "price": 137.68,
+      "change": -2.93,
+      "change_pct": -2.084,
+      "as_of": "2026-12-30T22:56:36Z",
+      "freshness_seconds": 6,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NGM"
     },
     "VIX": {
       "status": "available",
-      "price": 17.02,
-      "change": 2.2,
-      "change_pct": 14.845,
-      "as_of": "2026-12-30T19:13:01Z",
-      "freshness_seconds": 908,
+      "price": 16.82,
+      "change": 2.0,
+      "change_pct": 13.495,
+      "as_of": "2026-12-30T21:15:00Z",
+      "freshness_seconds": 6102,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "CXI"
@@ -85,107 +85,107 @@
       "price": 5.056,
       "change": 0.028,
       "change_pct": 0.557,
-      "as_of": "2026-12-30T19:13:04Z",
-      "freshness_seconds": 905,
+      "as_of": "2026-12-30T19:55:00Z",
+      "freshness_seconds": 10902,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "CGI"
     },
     "DXY": {
       "status": "available",
-      "price": 106.865,
-      "change": 0.495,
-      "change_pct": 0.465,
-      "as_of": "2026-12-30T19:18:07Z",
-      "freshness_seconds": 602,
+      "price": 106.957,
+      "change": 0.587,
+      "change_pct": 0.552,
+      "as_of": "2026-12-30T22:46:39Z",
+      "freshness_seconds": 603,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NYB"
     },
     "NVDA": {
       "status": "available",
-      "price": 135.53,
-      "change": 0.6,
-      "change_pct": 0.445,
-      "as_of": "2026-12-30T19:28:07Z",
-      "freshness_seconds": 2,
+      "price": 136.0299,
+      "change": 1.0999,
+      "change_pct": 0.815,
+      "as_of": "2026-12-30T22:56:37Z",
+      "freshness_seconds": 5,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NMS"
     },
     "MSFT": {
       "status": "available",
-      "price": 458.375,
-      "change": -0.535,
-      "change_pct": -0.117,
-      "as_of": "2026-12-30T19:28:00Z",
-      "freshness_seconds": 9,
+      "price": 462.01,
+      "change": 3.1,
+      "change_pct": 0.676,
+      "as_of": "2026-12-30T22:50:18Z",
+      "freshness_seconds": 384,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NMS"
     },
     "AAPL": {
       "status": "available",
-      "price": 338.36,
-      "change": -3.18,
-      "change_pct": -0.931,
-      "as_of": "2026-12-30T19:28:08Z",
-      "freshness_seconds": 1,
+      "price": 339.85,
+      "change": -1.69,
+      "change_pct": -0.495,
+      "as_of": "2026-12-30T22:56:25Z",
+      "freshness_seconds": 17,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NMS"
     },
     "AMZN": {
       "status": "available",
-      "price": 270.36,
-      "change": -2.47,
-      "change_pct": -0.905,
-      "as_of": "2026-12-30T19:28:09Z",
-      "freshness_seconds": 0,
+      "price": 271.8094,
+      "change": -1.0206,
+      "change_pct": -0.374,
+      "as_of": "2026-12-30T22:55:58Z",
+      "freshness_seconds": 44,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NMS"
     },
     "META": {
       "status": "available",
-      "price": 699.93,
-      "change": -32.11,
-      "change_pct": -4.386,
-      "as_of": "2026-12-30T19:28:05Z",
-      "freshness_seconds": 4,
+      "price": 704.99,
+      "change": -27.05,
+      "change_pct": -3.695,
+      "as_of": "2026-12-30T22:52:07Z",
+      "freshness_seconds": 275,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NMS"
     },
     "GOOGL": {
       "status": "available",
-      "price": 280.15,
-      "change": -9.77,
-      "change_pct": -3.37,
-      "as_of": "2026-12-30T19:28:08Z",
-      "freshness_seconds": 2,
+      "price": 281.77,
+      "change": -8.15,
+      "change_pct": -2.811,
+      "as_of": "2026-12-30T22:55:55Z",
+      "freshness_seconds": 47,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NMS"
     },
     "AVGO": {
       "status": "available",
-      "price": 391.22,
-      "change": 2.28,
-      "change_pct": 0.586,
-      "as_of": "2026-12-30T19:28:09Z",
-      "freshness_seconds": 1,
+      "price": 393.16,
+      "change": 4.22,
+      "change_pct": 1.085,
+      "as_of": "2026-12-30T22:55:32Z",
+      "freshness_seconds": 70,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NMS"
     },
     "TSLA": {
       "status": "available",
-      "price": 382.51,
-      "change": -9.65,
-      "change_pct": -2.461,
-      "as_of": "2026-12-30T19:28:08Z",
-      "freshness_seconds": 2,
+      "price": 387.02,
+      "change": -5.14,
+      "change_pct": -1.311,
+      "as_of": "2026-12-30T22:56:10Z",
+      "freshness_seconds": 33,
       "latency_class": "public-delayed-or-indicative",
       "source": "Yahoo Finance public chart",
       "exchange": "NMS"
@@ -217,13 +217,13 @@
         "status": "available",
         "state": "downtrend",
         "event": "inside channel",
-        "slope_points_per_bar": -67.6254,
-        "normalized_slope": -6.042,
-        "quality_r2": 0.565,
-        "center": 26144.12,
-        "upper": 27493.35,
-        "lower": 24794.89,
-        "last": 27729.5,
+        "slope_points_per_bar": -67.5073,
+        "normalized_slope": -6.078,
+        "quality_r2": 0.563,
+        "center": 26148.8,
+        "upper": 27500.32,
+        "lower": 24797.29,
+        "last": 27801.5,
         "bars": 60,
         "as_of": "2026-12-30T05:00:00Z"
       }
@@ -234,36 +234,36 @@
   },
   "breadth": {
     "coverage": 8,
-    "advancers": 2,
-    "decliners": 6,
-    "average_change_pct": -1.392,
-    "dispersion_pct": 1.71,
+    "advancers": 3,
+    "decliners": 5,
+    "average_change_pct": -0.764,
+    "dispersion_pct": 1.631,
     "leaders": [
       {
         "symbol": "AVGO",
-        "change_pct": 0.586
+        "change_pct": 1.085
       },
       {
         "symbol": "NVDA",
-        "change_pct": 0.445
+        "change_pct": 0.815
       },
       {
         "symbol": "MSFT",
-        "change_pct": -0.117
+        "change_pct": 0.676
       }
     ],
     "laggards": [
       {
         "symbol": "META",
-        "change_pct": -4.386
+        "change_pct": -3.695
       },
       {
         "symbol": "GOOGL",
-        "change_pct": -3.37
+        "change_pct": -2.811
       },
       {
         "symbol": "TSLA",
-        "change_pct": -2.461
+        "change_pct": -1.311
       }
     ]
   },
@@ -604,61 +604,61 @@
       "name": "Regime Transition Classifier",
       "reading": "two-way-auction",
       "confidence": 0.83,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     },
     {
       "name": "Breadth & Leadership Monitor",
-      "reading": "2 up / 6 down",
+      "reading": "3 up / 5 down",
       "confidence": 0.75,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     },
     {
       "name": "Treasury Funding Stress Monitor",
       "reading": "public rates and official communications active",
       "confidence": 0.62,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     },
     {
       "name": "Volatility & Gamma Proxy",
       "reading": "proxy active; no dealer-position claim",
       "confidence": 0.55,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     },
     {
       "name": "Narrative Velocity",
       "reading": "0 high-relevance developments",
       "confidence": 0.7,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     },
     {
       "name": "Freshness Quarantine",
       "reading": "20/24 sources healthy",
       "confidence": 0.83,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     },
     {
       "name": "Cash-Open Auction Playbook",
       "reading": "opening-drive classification ready",
       "confidence": 0.7,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     },
     {
       "name": "Anomaly & Divergence Detector",
       "reading": "0 active divergences",
       "confidence": 0.75,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     },
     {
       "name": "FOMC Language Drift Monitor",
       "reading": "official-language comparison active",
       "confidence": 0.65,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     },
     {
       "name": "Risk Budget & Permission Gate",
       "reading": "fail-closed controls active",
       "confidence": 0.9,
-      "as_of": "2026-12-30T19:28:08.643050Z"
+      "as_of": "2026-12-30T22:56:41.549477Z"
     }
   ],
   "source_health": [
@@ -689,105 +689,105 @@
     {
       "name": "Market: QQQ",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08Z",
+      "as_of": "2026-12-30T22:54:38Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 820,
+      "item_count": 861,
       "error": null
     },
     {
       "name": "Market: SOXX",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:07Z",
+      "as_of": "2026-12-30T22:56:36Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 821,
+      "item_count": 862,
       "error": null
     },
     {
       "name": "Market: VIX",
       "status": "healthy",
-      "as_of": "2026-12-30T19:13:01Z",
+      "as_of": "2026-12-30T21:15:00Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 566,
+      "item_count": 590,
       "error": null
     },
     {
       "name": "Market: US10Y",
       "status": "healthy",
-      "as_of": "2026-12-30T19:13:04Z",
+      "as_of": "2026-12-30T19:55:00Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 355,
+      "item_count": 363,
       "error": null
     },
     {
       "name": "Market: DXY",
       "status": "healthy",
-      "as_of": "2026-12-30T19:18:07Z",
+      "as_of": "2026-12-30T22:46:39Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 824,
+      "item_count": 866,
       "error": null
     },
     {
       "name": "Market: NVDA",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:07Z",
+      "as_of": "2026-12-30T22:56:37Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 823,
+      "item_count": 865,
       "error": null
     },
     {
       "name": "Market: MSFT",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:00Z",
+      "as_of": "2026-12-30T22:50:18Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 741,
+      "item_count": 781,
       "error": null
     },
     {
       "name": "Market: AAPL",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08Z",
+      "as_of": "2026-12-30T22:56:25Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 766,
+      "item_count": 805,
       "error": null
     },
     {
       "name": "Market: AMZN",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:09Z",
+      "as_of": "2026-12-30T22:55:58Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 799,
+      "item_count": 840,
       "error": null
     },
     {
       "name": "Market: META",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:05Z",
+      "as_of": "2026-12-30T22:52:07Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 750,
+      "item_count": 788,
       "error": null
     },
     {
       "name": "Market: GOOGL",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08Z",
+      "as_of": "2026-12-30T22:55:55Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 818,
+      "item_count": 859,
       "error": null
     },
     {
       "name": "Market: AVGO",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:09Z",
+      "as_of": "2026-12-30T22:55:32Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 815,
+      "item_count": 855,
       "error": null
     },
     {
       "name": "Market: TSLA",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08Z",
+      "as_of": "2026-12-30T22:56:10Z",
       "latency_class": "public-delayed-or-indicative",
-      "item_count": 823,
+      "item_count": 865,
       "error": null
     },
     {
@@ -801,7 +801,7 @@
     {
       "name": "Federal Reserve",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08.643050Z",
+      "as_of": "2026-12-30T22:56:41.549477Z",
       "latency_class": "official-live",
       "item_count": 8,
       "error": null
@@ -809,7 +809,7 @@
     {
       "name": "BLS",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08.643050Z",
+      "as_of": "2026-12-30T22:56:41.549477Z",
       "latency_class": "official-live",
       "item_count": 1,
       "error": null
@@ -817,7 +817,7 @@
     {
       "name": "U.S. Treasury",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08.643050Z",
+      "as_of": "2026-12-30T22:56:41.549477Z",
       "latency_class": "official-live",
       "item_count": 10,
       "error": null
@@ -825,7 +825,7 @@
     {
       "name": "SEC",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08.643050Z",
+      "as_of": "2026-12-30T22:56:41.549477Z",
       "latency_class": "official-live",
       "item_count": 8,
       "error": null
@@ -833,7 +833,7 @@
     {
       "name": "CFTC",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08.643050Z",
+      "as_of": "2026-12-30T22:56:41.549477Z",
       "latency_class": "official-live",
       "item_count": 8,
       "error": null
@@ -849,7 +849,7 @@
     {
       "name": "BLS release calendar",
       "status": "healthy",
-      "as_of": "2026-12-30T19:28:08.643050Z",
+      "as_of": "2026-12-30T22:56:41.549477Z",
       "latency_class": "official-live",
       "item_count": 12,
       "error": null
